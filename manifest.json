@@ -1,7 +1,7 @@
 {
   "name": "Hisense SG Master Portal",
   "short_name": "Hisense SG",
-  "start_url": "./",
+  "start_url": "/hisense-sg-portal/",
   "display": "standalone",
   "background_color": "#00AAA6",
   "theme_color": "#00AAA6",
